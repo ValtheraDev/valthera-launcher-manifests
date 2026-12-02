@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "valthera-core",
+    "version": "v0.3.0",
+    "download_url": "https://github.com/ValtheraDev/valthera-launcher-manifests/releases/download/valthera-core-v0.3.0/valtheracore-v0.3.0.jar",
+    "expected_sha256": "8b7dfb2106e75551fa29810ececef9094ad275d705093705aa0997533444eb0a"
+  },
+  {
+    "repo": "valthera-faction-common",
+    "version": "v0.5.0",
+    "download_url": "https://github.com/ValtheraDev/valthera-launcher-manifests/releases/download/valthera-faction-common-v0.5.0/valtherafactioncommon-v0.5.0.jar",
+    "expected_sha256": "1d11cc0d6600cfe825fe6b8bca77bfd23407c07a9c1e469e94d6fbf2d457e68d"
+  },
+  {
+    "repo": "valthera-mod",
+    "version": "v0.1.0",
+    "download_url": "https://github.com/ValtheraDev/valthera-launcher-manifests/releases/download/valthera-mod-v0.1.0/valtheramod-v0.1.0.jar",
+    "expected_sha256": "28ae9b891349f77c058549593a0a0397208894db3af2dcedba50542acf4cd148"
+  },
+  {
+    "repo": "lwjgl3ify",
+    "version": "3.0.10",
+    "download_url": "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.0.10/lwjgl3ify-3.0.10.jar",
+    "expected_sha256": "3e943d5c9f1767528c149d2e88bf57870fbfc458a10ed6ac0333c339f82b15d1"
+  },
+  {
+    "repo": "GTNHLib",
+    "version": "0.9.20",
+    "download_url": "https://nexus.gtnewhorizons.com/repository/public/com/github/GTNewHorizons/GTNHLib/0.9.20/GTNHLib-0.9.20.jar",
+    "expected_sha256": "d279fe5809a40bf847903fe22d8f5e70dd9f9c210674feed9a6c88ad8e5815b0"
+  },
+  {
+    "repo": "Hodgepodge",
+    "version": "2.7.62",
+    "download_url": "https://nexus.gtnewhorizons.com/repository/public/com/github/GTNewHorizons/Hodgepodge/2.7.62/Hodgepodge-2.7.62.jar",
+    "expected_sha256": "a4140512f716f5385d4f76f2272760c3223039db691e5e653185303e09789921"
+  },
+  {
+    "repo": "unimixins",
+    "version": "0.2.1",
+    "download_url": "https://github.com/LegacyModdingMC/UniMixins/releases/download/0.2.1/%2Bunimixins-all-1.7.10-0.2.1.jar",
+    "expected_sha256": "69ecf53ec808c1219fc40b98c2464b4546f035e401591effd0229a2787e10666"
+  }
+]
